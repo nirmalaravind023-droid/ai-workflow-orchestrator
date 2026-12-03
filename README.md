@@ -1,8 +1,8 @@
 # AI Workflow Orchestrator
 
-Production-style FastAPI backend for submitting, executing, observing, and auditing asynchronous AI workflow jobs.
+A FastAPI backend for submitting AI jobs, processing them in the background and tracking their results.
 
-This project is intentionally backend-first. It demonstrates API architecture, async job orchestration, PostgreSQL persistence, Redis-backed workers, JWT authentication, role-based authorization, AI provider abstraction, structured logs, metrics, tests, Dockerized local development, and CI.
+I built this project to explore API architecture, async job orchestration, PostgreSQL persistence, Redis-backed workers, JWT authentication, role-based authorization, AI provider abstraction, structured logs, metrics, tests, Dockerized local development, and CI.
 
 ## Architecture
 
